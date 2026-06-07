@@ -1,0 +1,45 @@
+{
+    "name": "convelta-backend",
+    "version": "1.0.0",
+    "description": "Backend for Convelta",
+    "main": "dist/server.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+        "build": "tsc",
+        "start": "node dist/server.js"
+    },
+    "keywords": [
+        "converter",
+        "express",
+        "typescript"
+    ],
+    "license": "MIT",
+    "dependencies": {
+        "archiver": "^8.0.0",
+        "compression": "^1.8.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "fast-xml-parser": "^5.8.0",
+        "fs-extra": "^11.2.0",
+        "multer": "^1.4.5-lts.1",
+        "papaparse": "^5.4.1",
+        "pdf-img-convert": "^2.0.0",
+        "pdf-lib": "^1.17.1",
+        "pdf-to-img": "^6.1.0",
+        "sharp": "^0.33.4",
+        "xlsx": "^0.18.5"
+    },
+    "devDependencies": {
+        "@types/archiver": "^7.0.0",
+        "@types/compression": "^1.8.1",
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/fs-extra": "^11.0.4",
+        "@types/multer": "^1.4.11",
+        "@types/node": "^20.14.12",
+        "@types/papaparse": "^5.3.14",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.5.4"
+    }
+}
