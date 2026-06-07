@@ -9,19 +9,8 @@ const app = express();
 
 app.use(
     cors({
-        origin: (origin, callback) => {
-            const clientUrls = (process.env.CLIENT_URL || "http://localhost:5173").split(",").map(url => url.trim());
-            
-            // Allow requests with no origin (like mobile apps or curl requests)
-            if (!origin) return callback(null, true);
-            
-            if (clientUrls.includes(origin)) {
-                return callback(null, true);
-            }
-            
-            return callback(new Error("CORS validation failed for origin " + origin), false);
-        },
-        credentials: true
+        origin: "*", // Allow all origins to fix CORS issues on public APIs
+        credentials: false
     })
 );
 app.use(compression());
